@@ -324,9 +324,7 @@
 <p>For questions, technical support, privacy concerns, complaints, or data deletion requests, please contact:</p>
 <p><strong>Developer:</strong> ARTLabX</p>
 <p><strong>App Name:</strong> ReelTimeout</p>
-<p><strong>Package Name:</strong> com.reeltimeout.app</p>
 <p><strong>Email:</strong> <a href="mailto:supportarteditor@gmail.com">supportarteditor@gmail.com</a></p>
-<p><strong>Address:</strong> Garhwa, Jharkhand – 822114, India</p>
 <p>Information voluntarily provided through support communications will be used to address your request and comply with applicable legal obligations.</p>
 
 </article>
